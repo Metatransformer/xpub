@@ -1,0 +1,28 @@
+{
+  "name": "@metatransformer/xpub",
+  "version": "1.0.0",
+  "description": "Convert Markdown to X Articles-ready output with table-to-image conversion",
+  "main": "dist/index.js",
+  "bin": {
+    "xpub": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": ["markdown", "x", "twitter", "articles", "cli"],
+  "author": "Metatransformer LLC",
+  "license": "MIT",
+  "dependencies": {
+    "clipboardy": "^4.0.0",
+    "commander": "^13.1.0",
+    "highlight.js": "^11.11.1",
+    "marked": "^15.0.7",
+    "open": "^10.1.2",
+    "puppeteer": "^24.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
