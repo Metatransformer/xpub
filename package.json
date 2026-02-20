@@ -13,6 +13,10 @@
   "keywords": ["markdown", "x", "twitter", "articles", "cli"],
   "author": "Metatransformer LLC",
   "license": "MIT",
+  "files": ["dist", "README.md"],
+  "publishConfig": {
+    "access": "public"
+  },
   "dependencies": {
     "clipboardy": "^4.0.0",
     "commander": "^13.1.0",
